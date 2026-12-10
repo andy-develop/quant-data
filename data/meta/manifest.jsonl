@@ -627,3 +627,12 @@
 {"event": "gen_payload", "at": "2026-12-10 09:41", "hl_last": "2026-12-09", "hs300_last": "2026-12-09", "zz500snlv_last": "2026-12-09"}
 {"event": "build_weather", "at": "2026-12-10 09:41", "indices": ["000001", "000300", "399001", "399006", "932000"], "size_kb": 358.8}
 {"event": "check_health", "at": "2026-12-10 09:41", "errors": [], "warnings": []}
+{"event": "ensure_calendar", "at": "2026-12-11 03:03", "status": "ok", "end": "2029-01-30", "remain_days": 781}
+{"event": "fetch_index", "at": "2026-12-11 03:04", "backfill": false}
+{"event": "fetch_etf", "at": "2026-12-11 03:04"}
+{"event": "fetch_stock", "at": "2026-12-11 03:05", "batch": 5168, "fq": 0, "ok": 5168, "fail": 0, "sec": 0, "end": "2026-12-10"}
+{"event": "fetch_snapshot", "at": "2026-12-11 03:05", "day": "20261211", "etf": 32, "index": 5}
+{"event": "build_factors", "at": "2026-12-11 03:05", "stock_rows": 3438015}
+{"event": "gen_payload", "at": "2026-12-11 03:05", "hl_last": "2026-12-10", "hs300_last": "2026-12-10", "zz500snlv_last": "2026-12-10"}
+{"event": "build_weather", "at": "2026-12-11 03:05", "indices": ["000001", "000300", "399001", "399006", "932000"], "size_kb": 358.6}
+{"event": "check_health", "at": "2026-12-11 03:05", "errors": [], "warnings": []}
