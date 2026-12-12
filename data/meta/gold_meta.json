@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T10:54:52Z",
+  "generated_at_utc": "2026-12-12T17:00:49Z",
   "sources": {
     "XAU": "sina GlobalFuturesService.getGlobalFuturesDailyKLine?symbol=XAU",
     "AU0": "sina InnerFuturesNewService.getDailyKLine?symbol=AU0",
@@ -8,10 +8,10 @@
   "checks": [
     {
       "name": "XAU",
-      "daily_rows": 5186,
+      "daily_rows": 5185,
       "weekly_rows": 1043,
-      "date_min": "2006-12-05",
-      "date_max": "2026-12-04",
+      "date_min": "2006-12-13",
+      "date_max": "2026-12-11",
       "stale_days": 1,
       "fatal": [],
       "warn": [
@@ -22,10 +22,10 @@
     },
     {
       "name": "AU0",
-      "daily_rows": 4605,
-      "weekly_rows": 968,
+      "daily_rows": 4610,
+      "weekly_rows": 969,
       "date_min": "2008-01-09",
-      "date_max": "2026-12-04",
+      "date_max": "2026-12-11",
       "stale_days": 1,
       "fatal": [],
       "warn": [
@@ -35,10 +35,10 @@
     },
     {
       "name": "SH511880",
-      "daily_rows": 3258,
-      "weekly_rows": 688,
+      "daily_rows": 3263,
+      "weekly_rows": 689,
       "date_min": "2013-07-12",
-      "date_max": "2026-12-04",
+      "date_max": "2026-12-11",
       "stale_days": 1,
       "fatal": [],
       "warn": [
@@ -48,10 +48,10 @@
     }
   ],
   "rows": {
-    "gold_daily": 13049,
-    "gold_weekly": 2011,
-    "xau_daily": 5186,
-    "au0_daily": 4605,
-    "cash_daily": 3258
+    "gold_daily": 13058,
+    "gold_weekly": 2012,
+    "xau_daily": 5185,
+    "au0_daily": 4610,
+    "cash_daily": 3263
   }
 }
